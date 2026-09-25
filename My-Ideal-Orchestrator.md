@@ -11,3 +11,5 @@ Here is a description of my ideal cloud agent orchestration system:
 9. The task system should be reachable by MCP.
 10. I should be able to configure agents to listen to and modify ticket states.
 11. Agents should connect to my messaging system where I can talk to them. But their sessions should be visible on the admin system also.
+12. Admin view shows the token usage and cost of each agent.
+
